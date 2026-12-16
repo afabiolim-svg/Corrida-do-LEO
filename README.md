@@ -16,6 +16,7 @@ A cada corrida, todos ganham moedas e **melhoram o veículo** na Oficina Maluca:
 - **Campeonato de 8 corridas**: Floresta, Praia, Deserto, Neve, Cidade, Vulcão, Noite Estrelada e a Final Maluca 🌈
 - Pegue **moedas** 🪙 e **estrelas** ⭐ (enchem o turbo), pule **banana** 🍌, lama, pedra e tronco
 - Na oficina dá para comprar o veículo novo e melhorar **motor**, **pneus** e **turbo**
+- 🎛️ **Cada veículo tem seus ajustes individuais** (potência, aderência e turbo), salvos por veículo, com atalhos Equilibrado, Velocidade e Controle — os rivais também regulam os deles!
 - Os rivais também melhoram os veículos deles — a oficina mostra as notícias!
 - O progresso fica salvo no navegador
 
